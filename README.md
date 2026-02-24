@@ -3,7 +3,7 @@ Name : Harshitha Umesh
 
 Assignment  : Python Basics Assignment ( Assignment-2)
 
-Questions Attempted : 18
+Questions Attempted : 17
 
 Special Instructions:
   1. Files are named with approriate names related to that program
