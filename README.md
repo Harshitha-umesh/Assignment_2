@@ -1,1 +1,1 @@
-1 some formulas refered from other sources.
+1. Some formulas refered from other sources.

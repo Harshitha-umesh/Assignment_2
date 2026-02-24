@@ -1,0 +1,10 @@
+Num1=int(input("enter first number :"))
+Num2=int(input("enter Second number :"))
+print("Results:")
+print(Num1,"+", Num2,"=", Num1+Num2)
+print(Num1, "-", Num2,"=", Num1-Num2)
+print( Num1, "*", Num2, "=", Num1*Num2)
+print(Num1, "/" ,Num2, "=", Num1/Num2)
+print( Num1, "%", Num2, "=", Num1%Num2)
+print( Num1, "^", Num2, "=", Num1^Num2)
+
